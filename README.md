@@ -77,7 +77,9 @@ The local dashboard shows the current step, a progress bar, the findings, and th
 
 ## Project site
 
-[Visit the project site](https://thisismrali.github.io/express-addon-review/) for the demo, workflow, and installation guide. GitHub Pages serves the `gh-pages` branch. Run `node scripts/build-pages.mjs` to build the site into `site-dist/` before updating the published branch.
+[Project overview](https://uxplugins.com/open-source/express-addon-review) · [Setup and workflow guide](https://uxplugins.com/open-source/express-addon-review/guide)
+
+For local development of the legacy GitHub Pages site, run `node scripts/build-pages.mjs` to build it into `site-dist/`.
 
 ## License
 

@@ -27,5 +27,5 @@
     "agents"
   ],
   "skillPath": ".claude/skills/express-addon-review",
-  "install": "npx skills add <owner>/express-addon-review --skill express-addon-review -a {{platform}}"
+  "install": "npx skills add ThisIsMrAli/express-addon-review --skill express-addon-review -a {{platform}}"
 }
