@@ -24,7 +24,110 @@ The browser walk supports preflight checks. Marketplace submission and approval 
 
 ## Install
 
-You’ll need Node.js 18 or newer and Git.
+Open your project folder in an agent with file and terminal access. Choose your tool and paste the first message into chat. After installation, start a fresh chat in the same folder and paste the second message.
+
+The agent uses Git and Node.js 18+ behind the scenes. Use a local browser for panel checks and screenshot capture.
+
+<details>
+<summary><strong>Claude Code</strong></summary>
+
+**Install once**
+
+```text
+Install express-addon-review for Claude Code from
+https://github.com/ThisIsMrAli/express-addon-review
+Clone or reuse a permanent checkout outside my project.
+Link its .claude/skills/express-addon-review folder into
+~/.claude/skills/ without replacing existing installations.
+Verify SKILL.md and the scripts through the link.
+```
+
+**Start a session**
+
+Open your project in Claude Code. Use the slash command in a new session.
+
+```text
+/express-addon-review Review this Adobe Express add-on for Marketplace. Test both themes and show me the findings before editing.
+```
+
+</details>
+
+<details>
+<summary><strong>Codex</strong></summary>
+
+**Install once**
+
+```text
+Install express-addon-review for Codex from
+https://github.com/ThisIsMrAli/express-addon-review
+Clone or reuse a permanent checkout outside my project.
+Link its .claude/skills/express-addon-review folder into
+~/.agents/skills/ without replacing existing installations.
+Verify SKILL.md and the scripts through the link.
+```
+
+**Start a session**
+
+Open your project in Codex. Type $ to find the installed skill.
+
+```text
+$express-addon-review Review this Adobe Express add-on for Marketplace. Test both themes and show me the findings before editing.
+```
+
+</details>
+
+<details>
+<summary><strong>Cursor</strong></summary>
+
+**Install once**
+
+```text
+Install express-addon-review for Cursor from
+https://github.com/ThisIsMrAli/express-addon-review
+Clone or reuse a permanent checkout outside my project.
+Link its .claude/skills/express-addon-review folder into
+~/.cursor/skills/ without replacing existing installations.
+Verify SKILL.md and the scripts through the link.
+```
+
+**Start a session**
+
+Open your project in Cursor. In Agent chat, type / and select the skill before adding the request.
+
+```text
+/express-addon-review Review this Adobe Express add-on for Marketplace. Test both themes and show me the findings before editing.
+```
+
+</details>
+
+<details>
+<summary><strong>Gemini CLI</strong></summary>
+
+**Install once**
+
+```text
+Install express-addon-review for Gemini CLI from
+https://github.com/ThisIsMrAli/express-addon-review
+Clone or reuse a permanent checkout outside my project.
+Link its .claude/skills/express-addon-review folder into
+~/.gemini/skills/ without replacing existing installations.
+Verify SKILL.md and the scripts through the link.
+```
+
+**Start a session**
+
+Open your project in Gemini CLI. Use /skills list to check discovery, then ask for the skill by name.
+
+```text
+Use express-addon-review to review this Adobe Express add-on for Marketplace. Test both themes and show me the findings before editing.
+```
+
+</details>
+
+For a project-only install, replace ~/ with ./ in the destination. Keep the checkout in place so the link continues to work.
+
+<details>
+<summary>Optional terminal installation for multiple agents</summary>
 
 ```bash
 git clone https://github.com/ThisIsMrAli/express-addon-review.git
@@ -32,13 +135,13 @@ cd express-addon-review
 node install-agents.mjs --global
 ```
 
-Open a new chat in **Codex**, **Claude Code**, or **Cursor** with your project open. The installer also links supported tools such as Gemini CLI and Windsurf. Keep the checkout on disk so the links continue to work. Omit `--global` to link skills inside the checkout only.
+Run this in a separate tools folder. The installer links the checkout across supported agents. Check existing skill links first because the installer can replace them.
 
-> Use express-addon-review to review the Adobe Express add-on in this folder before marketplace submission.
+</details>
 
 ## Run a review
 
-On this computer, after the install above, open Cursor in any folder and ask it to run Express Add-on Review on the add-on path. You can also type `/express-addon-review`. The agent follows [`.claude/skills/express-addon-review/SKILL.md`](.claude/skills/express-addon-review/SKILL.md). The review stays on this machine: the dashboard is a localhost page, and the panel is built and served here. It does not need an Adobe sign-in.
+The agent follows [`.claude/skills/express-addon-review/SKILL.md`](.claude/skills/express-addon-review/SKILL.md). The review stays on this machine: the dashboard is a localhost page, and the panel is built and served here. It does not need an Adobe sign-in.
 
 To run the pieces yourself:
 
