@@ -24,27 +24,29 @@ The browser walk supports preflight checks. Marketplace submission and approval 
 
 ## Install
 
-Open your project folder in an agent with file and terminal access. Choose your tool and paste the first message into chat. After installation, start a fresh chat in the same folder and paste the second message.
+Choose your coding tool below. Both examples are messages you send to the AI. You can skip installation if you already have the skill.
 
 The agent uses Git and Node.js 18+ behind the scenes. Use a local browser for panel checks and screenshot capture.
 
 <details>
 <summary><strong>Claude Code</strong></summary>
 
-**Install once**
+**1. Install once in Claude Code**
+
+Open your project in Claude Code. Copy the entire message below, paste it into the Claude Code conversation prompt and press Enter. Do not run it as a shell command. Let the agent handle the setup.
 
 ```text
-Install express-addon-review for Claude Code from
+Please install express-addon-review for Claude Code from
 https://github.com/ThisIsMrAli/express-addon-review
-Clone or reuse a permanent checkout outside my project.
-Link its .claude/skills/express-addon-review folder into
-~/.claude/skills/ without replacing existing installations.
-Verify SKILL.md and the scripts through the link.
+Keep the repository outside my project and link its
+.claude/skills/express-addon-review folder into ~/.claude/skills/
+Preserve existing installations. Check that the skill and its
+scripts are accessible, then tell me when it is ready.
 ```
 
-**Start a session**
+**2. Use the skill in a new chat**
 
-Open your project in Claude Code. Use the slash command in a new session.
+Once Claude Code confirms installation, start a new conversation in the same project. Paste the example below into the Claude Code conversation prompt and press Enter. You can change the task to fit your project.
 
 ```text
 /express-addon-review Review this Adobe Express add-on for Marketplace. Test both themes and show me the findings before editing.
@@ -55,20 +57,22 @@ Open your project in Claude Code. Use the slash command in a new session.
 <details>
 <summary><strong>Codex</strong></summary>
 
-**Install once**
+**1. Install once in Codex**
+
+Open your project in Codex. Copy the entire message below, paste it into the Codex chat box and press Enter. Do not run it as a shell command. Let the agent handle the setup.
 
 ```text
-Install express-addon-review for Codex from
+Please install express-addon-review for Codex from
 https://github.com/ThisIsMrAli/express-addon-review
-Clone or reuse a permanent checkout outside my project.
-Link its .claude/skills/express-addon-review folder into
-~/.agents/skills/ without replacing existing installations.
-Verify SKILL.md and the scripts through the link.
+Keep the repository outside my project and link its
+.claude/skills/express-addon-review folder into ~/.agents/skills/
+Preserve existing installations. Check that the skill and its
+scripts are accessible, then tell me when it is ready.
 ```
 
-**Start a session**
+**2. Use the skill in a new chat**
 
-Open your project in Codex. Type $ to find the installed skill.
+Once Codex confirms installation, start a new conversation in the same project. Paste the example below into the Codex chat box and press Enter. You can change the task to fit your project.
 
 ```text
 $express-addon-review Review this Adobe Express add-on for Marketplace. Test both themes and show me the findings before editing.
@@ -79,20 +83,22 @@ $express-addon-review Review this Adobe Express add-on for Marketplace. Test bot
 <details>
 <summary><strong>Cursor</strong></summary>
 
-**Install once**
+**1. Install once in Cursor**
+
+Open your project in Cursor. Copy the entire message below, paste it into the Cursor chat box in Agent mode and press Enter. Do not run it as a shell command. Let the agent handle the setup.
 
 ```text
-Install express-addon-review for Cursor from
+Please install express-addon-review for Cursor from
 https://github.com/ThisIsMrAli/express-addon-review
-Clone or reuse a permanent checkout outside my project.
-Link its .claude/skills/express-addon-review folder into
-~/.cursor/skills/ without replacing existing installations.
-Verify SKILL.md and the scripts through the link.
+Keep the repository outside my project and link its
+.claude/skills/express-addon-review folder into ~/.cursor/skills/
+Preserve existing installations. Check that the skill and its
+scripts are accessible, then tell me when it is ready.
 ```
 
-**Start a session**
+**2. Use the skill in a new chat**
 
-Open your project in Cursor. In Agent chat, type / and select the skill before adding the request.
+Once Cursor confirms installation, start a new conversation in the same project. Paste the example below into the Cursor chat box in Agent mode and press Enter. You can change the task to fit your project.
 
 ```text
 /express-addon-review Review this Adobe Express add-on for Marketplace. Test both themes and show me the findings before editing.
@@ -103,20 +109,22 @@ Open your project in Cursor. In Agent chat, type / and select the skill before a
 <details>
 <summary><strong>Gemini CLI</strong></summary>
 
-**Install once**
+**1. Install once in Gemini CLI**
+
+Open your project in Gemini CLI. Copy the entire message below, paste it into the Gemini CLI conversation prompt and press Enter. Do not run it as a shell command. Let the agent handle the setup.
 
 ```text
-Install express-addon-review for Gemini CLI from
+Please install express-addon-review for Gemini CLI from
 https://github.com/ThisIsMrAli/express-addon-review
-Clone or reuse a permanent checkout outside my project.
-Link its .claude/skills/express-addon-review folder into
-~/.gemini/skills/ without replacing existing installations.
-Verify SKILL.md and the scripts through the link.
+Keep the repository outside my project and link its
+.claude/skills/express-addon-review folder into ~/.gemini/skills/
+Preserve existing installations. Check that the skill and its
+scripts are accessible, then tell me when it is ready.
 ```
 
-**Start a session**
+**2. Use the skill in a new chat**
 
-Open your project in Gemini CLI. Use /skills list to check discovery, then ask for the skill by name.
+Once Gemini CLI confirms installation, start a new conversation in the same project. Paste the example below into the Gemini CLI conversation prompt and press Enter. You can change the task to fit your project.
 
 ```text
 Use express-addon-review to review this Adobe Express add-on for Marketplace. Test both themes and show me the findings before editing.
